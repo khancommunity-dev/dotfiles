@@ -1,0 +1,18 @@
+# Ghostty configuration file.
+
+# Theme
+theme = Dracula
+
+
+# Font
+font-family = "JetBrainsMono Nerd Font"
+font-size = 12
+
+
+# Window
+window-height = 40
+window-width = 100
+
+# Background
+background-opacity = 0.80
+background-blur = true
