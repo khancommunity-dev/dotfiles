@@ -18,3 +18,6 @@ eval "$(starship init zsh)"
 
 # Competion ignore case on
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
+
+# Path
+export PATH="$PATH:$HOME/.local/bin"
